@@ -1,0 +1,21 @@
+{
+"friends":[
+
+{
+ "name" : "ROLF",
+ "degree" : "Applied Computing"
+
+},
+{
+ "name": "Jose", 
+ "degree" : "Computer science"
+
+},
+{
+  "name" : "Anna", 
+  "degree": "Physics"
+}
+
+]
+
+}

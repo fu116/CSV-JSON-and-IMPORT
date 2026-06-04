@@ -1,0 +1,1 @@
+[{"name": "alemu", "age": "27", "slary": 250}, {"name": "abebe", "age": "30", "slary": 350}]

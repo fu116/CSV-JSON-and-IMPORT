@@ -1,0 +1,21 @@
+{
+ "workerInfo":[
+
+{
+    "worker_ID":"12",
+    "Department":"HR"
+},
+
+{
+    "worker_ID":"15",
+    "Department":"Finance"
+},
+
+{
+    "worker_ID":"16",
+    "Department":"IT"
+}
+
+ ]
+
+}
